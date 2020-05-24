@@ -96,30 +96,3 @@
 
 </details>
 
-
-### OAuth 2 with Auth0 in Go pt.7
-
-<details>
-  <summary>See content</summary>
-
-  <br/>
-
-- OAuth
-- Auth0
-- Authentication
-- Authorization
-
-</details>
-
-### Observability Metrics in Go pt.8
-
-<details>
-  <summary>See content</summary>
-
-  <br/>
-
-- Open Telemetry
-- Prometheus
-- Grafana
-
-</details>
