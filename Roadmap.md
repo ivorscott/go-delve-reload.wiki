@@ -35,7 +35,19 @@
 
 </details>
 
-### Building an API with Go pt.3
+### My API Workflow with Go pt.3
+
+<details>
+  <summary>See content</summary>
+
+  <br/>
+
+- A Demo
+- Profiling
+
+</details>
+
+### Building an API with Go pt.4
 
 <details>
   <summary>See content</summary>
@@ -55,46 +67,7 @@
 
 </details>
 
-### My API Workflow with Go pt.4
-
-<details>
-  <summary>See content</summary>
-
-  <br/>
-
-- A Demo
-- Profiling
-
-</details>
-
-### OAuth 2 with Auth0 in Go pt.5
-
-<details>
-  <summary>See content</summary>
-
-  <br/>
-
-- OAuth
-- Auth0
-- Authentication
-- Authorization
-
-</details>
-
-### Observability Metrics in Go pt.6
-
-<details>
-  <summary>See content</summary>
-
-  <br/>
-
-- Open Telemetry
-- Prometheus
-- Grafana
-
-</details>
-
-### Deploying with Swarm and Traefik pt.7
+### Deploying with Swarm and Traefik pt.5
 
 <details>
   <summary>See content</summary>
@@ -111,7 +84,7 @@
 
 </details>
 
-### CICD with Portainer and Drone pt.8
+### CICD with Portainer and Drone pt.6
 
 <details>
   <summary>See content</summary>
@@ -120,5 +93,33 @@
 
 - Drone CI
 - Portainer
+
+</details>
+
+
+### OAuth 2 with Auth0 in Go pt.7
+
+<details>
+  <summary>See content</summary>
+
+  <br/>
+
+- OAuth
+- Auth0
+- Authentication
+- Authorization
+
+</details>
+
+### Observability Metrics in Go pt.8
+
+<details>
+  <summary>See content</summary>
+
+  <br/>
+
+- Open Telemetry
+- Prometheus
+- Grafana
 
 </details>
